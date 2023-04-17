@@ -1,7 +1,3 @@
-URL Video explicativo
-
-* 
-
 Para la ejecución de las pruebas se realizaron los siguientes steps:
 * Duración del step 10s con 5 usuarios simultáneos
 * Duración del step 20s con 15 usuarios simultáneos
@@ -12,7 +8,7 @@ Para la ejecución de las pruebas se realizaron los siguientes steps:
 * Duración del step 20s con 5 usuarios simultáneos
 * Duración del step 20s con 0 usuarios simultáneos
 
-Herramientas:
+## Herramientas:
 1. Python 3.8 o superior.
 2. Flask Framework 1.1.x: micro framework web
 3. Flask RESTful
@@ -24,10 +20,11 @@ Herramientas:
 10. PostgreSQ
 11. K6
 
-Diagrama de contexto
-![Diagramas - Documento de visión - Modelo de Contexto - Alvaro ](https://user-images.githubusercontent.com/111259182/232380609-fafe54b0-cbe4-4874-9eae-620ce879b107.png)
+Maquina:
+![image](https://user-images.githubusercontent.com/2055110/232381666-f5d2ccfa-8071-4274-b22b-85abf342b555.png)
 
-Diagrama de concurrencia
-![Diagramas - Documento de visión - Copia de W4- concurrencia](https://user-images.githubusercontent.com/111259182/232381293-6886c5f2-25d1-4ebe-97a3-9c4a7e342548.png)
 
+## Presentacion:
+
+https://user-images.githubusercontent.com/2055110/232381578-66144b11-859e-40ae-a69a-891468f4818f.mp4
 
