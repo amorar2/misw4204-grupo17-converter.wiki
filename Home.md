@@ -1,1 +1,8 @@
-Welcome to the misw4204-grupo17-converter wiki!
+# Grupo 17
+
+**Integrantes:**
+* Alvaro Arlex Perez
+* Alexander Mora
+* Andres Camilo Cardenas
+* Juan David Henao
+
