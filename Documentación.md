@@ -33,7 +33,7 @@ Maquina:
 
 ## Presentacion:
 
-https://user-images.githubusercontent.com/2055110/232381578-66144b11-859e-40ae-a69a-891468f4818f.mp4.
+https://user-images.githubusercontent.com/2055110/232381578-66144b11-859e-40ae-a69a-891468f4818f.mp4
 
 
 
