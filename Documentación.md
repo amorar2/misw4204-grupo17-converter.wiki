@@ -1,3 +1,6 @@
+URL Video explicativo
+* 
+
 Para la ejecución de las pruebas se realizaron los siguientes steps:
 * Duración del step 10s con 5 usuarios simultáneos
 * Duración del step 20s con 15 usuarios simultáneos
