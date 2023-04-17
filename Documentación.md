@@ -27,6 +27,9 @@ Para la ejecución de las pruebas se realizaron los siguientes steps:
 ## Diagrama de concurrencia
 ![Diagramas - Documento de visión - Copia de W4- concurrencia](https://user-images.githubusercontent.com/111259182/232382131-55589a54-d33c-4d9e-bd39-d78449be3654.png)
 
+## Reporte de ejecucion
+![image](https://user-images.githubusercontent.com/2055110/232382526-90fe83aa-ab48-4177-ad28-6b4216d5b4a6.png)
+
 Maquina:
 ![image](https://user-images.githubusercontent.com/2055110/232381666-f5d2ccfa-8071-4274-b22b-85abf342b555.png)
 
