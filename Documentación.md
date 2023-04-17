@@ -18,4 +18,5 @@ Herramientas:
 8. Flask JWT Extended
 9. Werkzeug
 10. PostgreSQ
+11. K6
 
