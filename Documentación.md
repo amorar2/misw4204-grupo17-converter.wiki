@@ -21,11 +21,22 @@ Para la ejecución de las pruebas se realizaron los siguientes steps:
 11. K6
 12. Docker Compose
 
+## Diagrama de contexto
+![Diagramas - Documento de visión - Modelo de Contexto - Alvaro ](https://user-images.githubusercontent.com/111259182/232382174-104b6f67-79b8-4887-aba1-0003b8691eb9.png)
+
+## Diagrama de concurrencia
+![Diagramas - Documento de visión - Copia de W4- concurrencia](https://user-images.githubusercontent.com/111259182/232382131-55589a54-d33c-4d9e-bd39-d78449be3654.png)
+
 Maquina:
 ![image](https://user-images.githubusercontent.com/2055110/232381666-f5d2ccfa-8071-4274-b22b-85abf342b555.png)
 
 
 ## Presentacion:
 
-https://user-images.githubusercontent.com/2055110/232381578-66144b11-859e-40ae-a69a-891468f4818f.mp4
+https://user-images.githubusercontent.com/2055110/232381578-66144b11-859e-40ae-a69a-891468f4818f.mp4.
+
+
+
+
+
 
