@@ -1,4 +1,12 @@
-Para la ejecución de las pruebas se realizaron los siguientes steps:
+## Plan de pruebas
+### Para la ejecución de las pruebas se realizaron los siguientes steps:
+
+Primero se realizará el login con el endpoint POST /login con las credenciales de un usuario ya existente. Al loguearse se capturará el token JWT que servirá para autenticarse. Con el token capturado se procederá a llamar al endpoint POST /tasks para cargar un arquivo .tar.bz2 para convertirlo en .zip y se espera recibir un https status code 200 para saber que la petición se procesó adecuadamente y una respuesta como el ejemplo acontinuación:
+
+![imagen](https://user-images.githubusercontent.com/111406550/232383495-87338d36-898d-4277-a720-5d40b21c5a0e.png)
+
+Para llamar al endpoint POST /tasks se seguirá las siguientes etapas:
+
 * Duración del step 10s con 5 usuarios simultáneos
 * Duración del step 20s con 15 usuarios simultáneos
 * Duración del step 20s con 25 usuarios simultáneos
@@ -7,6 +15,8 @@ Para la ejecución de las pruebas se realizaron los siguientes steps:
 * Duración del step 20s con 20 usuarios simultáneos
 * Duración del step 20s con 5 usuarios simultáneos
 * Duración del step 20s con 0 usuarios simultáneos
+
+
 
 ## Herramientas:
 1. Python 3.8 o superior.
