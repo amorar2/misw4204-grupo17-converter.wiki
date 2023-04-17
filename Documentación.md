@@ -19,6 +19,7 @@ Para la ejecución de las pruebas se realizaron los siguientes steps:
 9. Werkzeug
 10. PostgreSQ
 11. K6
+12. Docker Compose
 
 Maquina:
 ![image](https://user-images.githubusercontent.com/2055110/232381666-f5d2ccfa-8071-4274-b22b-85abf342b555.png)
