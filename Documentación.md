@@ -9,8 +9,8 @@ Para la ejecución de las pruebas se realizaron los siguientes steps:
 * Duración del step 20s con 0 usuarios simultáneos
 
 ## Herramientas:
-1. Python 3.9.
-2. Flask Framework 2.2.x: micro framework web
+1. Python 3.8 o superior.
+2. Flask Framework 1.1.x: micro framework web
 3. Flask RESTful
 5. Flask Marshmallow
 6. Celery
@@ -29,6 +29,8 @@ Para la ejecución de las pruebas se realizaron los siguientes steps:
 
 ## Reporte de ejecucion
 ![image](https://user-images.githubusercontent.com/2055110/232382526-90fe83aa-ab48-4177-ad28-6b4216d5b4a6.png)
+![image](https://user-images.githubusercontent.com/2055110/232382586-f9fac601-8ded-4521-9805-819e82763a87.png)
+
 
 Maquina:
 ![image](https://user-images.githubusercontent.com/2055110/232381666-f5d2ccfa-8071-4274-b22b-85abf342b555.png)
