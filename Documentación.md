@@ -12,8 +12,8 @@ Para llamar al endpoint POST /tasks se seguirá las siguientes etapas:
 * Duración del step 20s con 25 usuarios simultáneos
 * Duración del step 20s con 35 usuarios simultáneos
 * Duración del step 20s con 45 usuarios simultáneos
-* Duración del step 20s con 20 usuarios simultáneos
-* Duración del step 20s con 5 usuarios simultáneos
+* Duración del step 20s con 80 usuarios simultáneos
+* Duración del step 20s con 100 usuarios simultáneos
 * Duración del step 20s con 0 usuarios simultáneos
 
 
