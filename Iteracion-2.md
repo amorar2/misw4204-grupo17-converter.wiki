@@ -1,3 +1,6 @@
+## Diagrama de despliegue
+
+![WhatsApp Image 2023-04-24 at 12 01 46 PM](https://user-images.githubusercontent.com/111259182/234065953-6125436a-ca83-433e-9fe9-633ff5f0bfca.jpeg)
 
 ## Resultados pruebas
 Se ejecutan las pruebas en el servidor, se logra evidenciar un promedio de maximo 70 usuarios concurrentes antes de comenzar a degradarse la api y obtener tiempos de respuesta mayores a 1500 ms.
