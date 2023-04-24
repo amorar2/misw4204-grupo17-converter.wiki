@@ -14,6 +14,9 @@ Se logra evidenciar tambien que la cola de mensajes queda con mensajes pendiente
 se evidencia un menor numero de peticiones o usuarios concurrentes, esto se considera debido a que la maquina local donde se ejecutaba tenia mayores recursos que la maquina en gcloud que se elige como una micro instancia, mejorando latencia pero sacrificando cantidad de usuarios a procesar.
 
 Video: 
-
 https://user-images.githubusercontent.com/2055110/234064012-517e3072-2d0e-42b3-92ba-f6778d64fa8a.mp4
+
+**Ejecucion y despliegue:**
+Se intenta realizar despliegue como codigo, dentro de la carpeta /infrastructure estan la mayoria de los comandos ejecutados desde el CLI de Gcloud para hacer el set up, algunos comandos faltan para la configuracion del servidor NFS que no fue posible hacer de manera automatizada.
+
 
