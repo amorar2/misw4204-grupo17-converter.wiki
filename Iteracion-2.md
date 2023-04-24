@@ -19,6 +19,12 @@ Se evidencia un menor numero de peticiones o usuarios concurrentes, esto se cons
 Video: 
 https://user-images.githubusercontent.com/2055110/234064012-517e3072-2d0e-42b3-92ba-f6778d64fa8a.mp4
 
+Video Resultados:
+
+https://user-images.githubusercontent.com/2055110/234068781-4dc99bf1-97f3-4f13-83bb-86dd26d7f31b.mp4
+
+
+
 **Ejecucion y despliegue:**
 Se intenta realizar despliegue como codigo, dentro de la carpeta /infrastructure estan la mayoria de los comandos ejecutados desde el CLI de Gcloud para hacer el set up, algunos comandos faltan para la configuracion del servidor NFS que no fue posible hacer de manera automatizada.
 
