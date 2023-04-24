@@ -8,4 +8,5 @@ Se ejecutan las pruebas en el servidor, se logra evidenciar un promedio de maxim
 Se logra evidenciar tambien que la cola de mensajes queda con mensajes pendientes por procesar luego de terminar la prueba de carga.
 ![image](https://user-images.githubusercontent.com/2055110/234063172-cbed81b4-1a61-46d3-8fcb-83e52f55d449.png)
 
-conclusiones: se evidencia un menor numero de peticiones o usuarios concurrentes, esto se considera debido a que la maquina local donde se ejecutaba tenia mayores recursos que la maquina en gcloud que se elige como una micro instancia, mejorando latencia pero sacrificando cantidad de usuarios a procesar.
+## conclusiones: 
+se evidencia un menor numero de peticiones o usuarios concurrentes, esto se considera debido a que la maquina local donde se ejecutaba tenia mayores recursos que la maquina en gcloud que se elige como una micro instancia, mejorando latencia pero sacrificando cantidad de usuarios a procesar.
