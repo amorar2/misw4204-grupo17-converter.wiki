@@ -1,14 +1,16 @@
 
-## Resultados pruebas
+## Resultados pruebas**
 Se ejecutan las pruebas en el servidor, se logra evidenciar un promedio de maximo 70 usuarios concurrentes antes de comenzar a degradarse la api y obtener tiempos de respuesta mayores a 1500 ms.
-
+**Ejecucion Iteracion 2**
 ![image](https://user-images.githubusercontent.com/2055110/234062903-d5d43bc7-921a-427b-932a-f38363dd9e99.png)
 
+**Ejecucion Anterior**
+![image](https://user-images.githubusercontent.com/2055110/232382526-90fe83aa-ab48-4177-ad28-6b4216d5b4a6.png)
 
 Se logra evidenciar tambien que la cola de mensajes queda con mensajes pendientes por procesar luego de terminar la prueba de carga.
 ![image](https://user-images.githubusercontent.com/2055110/234063172-cbed81b4-1a61-46d3-8fcb-83e52f55d449.png)
 
-## conclusiones: 
+## conclusiones: **
 se evidencia un menor numero de peticiones o usuarios concurrentes, esto se considera debido a que la maquina local donde se ejecutaba tenia mayores recursos que la maquina en gcloud que se elige como una micro instancia, mejorando latencia pero sacrificando cantidad de usuarios a procesar.
 
 Video: 
