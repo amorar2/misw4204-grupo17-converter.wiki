@@ -43,3 +43,7 @@ supere los 10 minutos (600 segundos).
 
 Se evidencia un numero lento de peticiones atendidas, se monitorea y cronometra el ejercicio varias veces hasta lograr procesar una tarea en menos de 10 minutos.
 ![image](https://user-images.githubusercontent.com/2055110/236729473-afc4d1f0-2ec3-4faf-b49c-6c29ce542e29.png)
+
+Se evidencia un alto uso de CPU en el proceso de conversion de archivos durante todo el transcurso de la prueba
+![image](https://user-images.githubusercontent.com/2055110/236729917-87a76425-cf4e-4dad-8eeb-72d7472aebd3.png)
+
