@@ -1,3 +1,7 @@
+## Video Sustentacion:
+
+https://user-images.githubusercontent.com/2055110/236732306-937fd83e-a61b-4889-bee5-eb45459bb7d9.mp4
+
 # Diagrama de arquitectura
 ![diagrama de arquitectura - entrega 3 - grupo 17](https://user-images.githubusercontent.com/111406550/236726074-874307a5-4b1c-4136-b3a9-6dc2cd8ebf70.png)
 
