@@ -38,3 +38,8 @@ pruebas de estrés deberán ser documentados con gráficas que ilustran cómo se
 sistema a medida que el número de usuarios convirtiendo archivos se incrementa, hasta llegar
 al punto en que el tiempo para iniciar el procesamiento de un archivo enviado por un usuario
 supere los 10 minutos (600 segundos).
+
+## Analisis Resultados
+
+Se evidencia un numero lento de peticiones atendidas, se monitorea y cronometra el ejercicio varias veces hasta lograr procesar una tarea en menos de 10 minutos.
+![image](https://user-images.githubusercontent.com/2055110/236729473-afc4d1f0-2ec3-4faf-b49c-6c29ce542e29.png)
