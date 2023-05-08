@@ -31,7 +31,8 @@ esta imagen recopila la ejecucion de la prueba durante una ejecucion promedio de
 ![image](https://user-images.githubusercontent.com/2055110/236729091-51140144-06c4-499a-b88c-22c1b043d06c.png)
 
 
-## Escenario 2. Se deberá definir un escenario donde se pueda probar cuál es la máxima cantidad
+## Escenario 2.
+Se deberá definir un escenario donde se pueda probar cuál es la máxima cantidad
 de archivos que pueden ser procesados por minuto en la aplicación. Para hacer pruebas de
 estrés se debe utilizar la herramienta Apache Bench (ab) o JMeter que debe instalarse en el
 ambiente de nube (para no sesgar los resultados de la prueba con la latencia que introduce la
