@@ -1,7 +1,8 @@
 # Diagrama de arquitectura
 ![diagrama de arquitectura - entrega 3 - grupo 17](https://user-images.githubusercontent.com/111406550/236726074-874307a5-4b1c-4136-b3a9-6dc2cd8ebf70.png)
 
-## Escenario 1. Se deberá definir un escenario donde se pueda probar cuál es la máxima cantidad
+## Escenario 1.
+Se deberá definir un escenario donde se pueda probar cuál es la máxima cantidad
 de peticiones HTTP por minuto que soporta el API con 30 archivos publicados. Para hacer
 pruebas de estrés se sugiere utilizar la herramienta Apache Bench (ab) o JMeter que debe
 instalarse en el ambiente de nube (para no sesgar los resultados de la prueba con la latencia
@@ -15,7 +16,13 @@ Restricciones del escenario. En las pruebas de stress el tiempo de respuesta pro
 página debe ser de máximo 1.500 ms, si este tiempo no se cumple, se concluye que el sistema
 NO soporta la cantidad de peticiones de la prueba. En caso de que durante una prueba se
 generen más de un 1% de errores en las peticiones de la prueba, se concluye que el sistema NO
-soporta la cantidad de peticiones. 
+soporta la cantidad de peticiones.
+
+Esta imagen representa la ejecucion de la prueba durante todo el tiempo
+![image](https://user-images.githubusercontent.com/2055110/236728971-b9444b9a-bfd2-4db8-9b66-4882e3ce1f50.png)
+
+esta imagen recopila la ejecucion de la prueba durante una ejecucion promedio de menos de 1500 ms, logrando 15 usuarios virtuales como tope antes de comenzar a degradar la aplicacion y el tiempo de respuesta.
+![image](https://user-images.githubusercontent.com/2055110/236729091-51140144-06c4-499a-b88c-22c1b043d06c.png)
 
 
 ## Escenario 2. Se deberá definir un escenario donde se pueda probar cuál es la máxima cantidad
