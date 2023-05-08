@@ -18,6 +18,8 @@ NO soporta la cantidad de peticiones de la prueba. En caso de que durante una pr
 generen más de un 1% de errores en las peticiones de la prueba, se concluye que el sistema NO
 soporta la cantidad de peticiones.
 
+## Analisis Resultados
+
 Esta imagen representa la ejecucion de la prueba durante todo el tiempo
 ![image](https://user-images.githubusercontent.com/2055110/236728971-b9444b9a-bfd2-4db8-9b66-4882e3ce1f50.png)
 
