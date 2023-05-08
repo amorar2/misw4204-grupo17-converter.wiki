@@ -1,3 +1,6 @@
+# Diagrama de arquitectura
+![diagrama de arquitectura - entrega 3 - grupo 17](https://user-images.githubusercontent.com/111406550/236726074-874307a5-4b1c-4136-b3a9-6dc2cd8ebf70.png)
+
 ## Escenario 1. Se deberá definir un escenario donde se pueda probar cuál es la máxima cantidad
 de peticiones HTTP por minuto que soporta el API con 30 archivos publicados. Para hacer
 pruebas de estrés se sugiere utilizar la herramienta Apache Bench (ab) o JMeter que debe
