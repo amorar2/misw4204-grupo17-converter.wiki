@@ -47,3 +47,8 @@ Se evidencia un numero lento de peticiones atendidas, se monitorea y cronometra 
 Se evidencia un alto uso de CPU en el proceso de conversion de archivos durante todo el transcurso de la prueba
 ![image](https://user-images.githubusercontent.com/2055110/236729917-87a76425-cf4e-4dad-8eeb-72d7472aebd3.png)
 
+Se concluye que la base de datos postgres muestra consumos muy bajos por debajo del 2-5% de cpu y memoria, el 
+![image](https://user-images.githubusercontent.com/2055110/236730251-b8573b62-3683-4674-9d9e-3affad092593.png)
+
+Se evidencia un incremento en el numero de conexiones que logra probar el funcionamiento del autoscaling en la plataforma.
+![image](https://user-images.githubusercontent.com/2055110/236730541-967f2260-743e-4cc4-9b1d-a9b9b3c0044b.png)
