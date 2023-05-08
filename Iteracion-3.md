@@ -41,6 +41,8 @@ supere los 10 minutos (600 segundos).
 
 ## Analisis Resultados
 
+Despues de multiples ejecuciones se logra obtener una metrica de 30 peticiones por minuto para no superar el tiempo de espera de una tarea en 10 minutos.
+
 Se evidencia un numero lento de peticiones atendidas, se monitorea y cronometra el ejercicio varias veces hasta lograr procesar una tarea en menos de 10 minutos.
 ![image](https://user-images.githubusercontent.com/2055110/236729473-afc4d1f0-2ec3-4faf-b49c-6c29ce542e29.png)
 
