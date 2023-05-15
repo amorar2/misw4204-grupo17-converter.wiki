@@ -49,10 +49,7 @@ supere los 10 minutos (600 segundos).
 
 ## Analisis Resultados
 
-Despues de multiples ejecuciones se logra obtener una metricaque sube de 30 peticiones por segundo  y luego de escalar a 3 pods logra subir alrededor de 5--60 conversiones por minuto para no superar el tiempo de espera de una tarea en 10 minutos.
-
-Se evidencia un alto uso de CPU en el proceso de conversion de archivos durante todo el transcurso de la prueba
-![image](https://user-images.githubusercontent.com/2055110/236729917-87a76425-cf4e-4dad-8eeb-72d7472aebd3.png)
+Despues de multiples ejecuciones se logra obtener una metricaque sube de 30 peticiones por minuto y luego de escalar a 3 pods logra subir alrededor de 5--60 conversiones por minuto para no superar el tiempo de espera de una tarea en 10 minutos.
 
 ![image](https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/c07de0c2-0a2f-44b3-aea4-3d97b35cdb6e)
 Esta imagen muestra las metricas del pub sub donde se logra ver que no quedan mensajes por mas de 10 minutos en la cola.
