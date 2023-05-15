@@ -25,8 +25,7 @@ soporta la cantidad de peticiones.
 ## Analisis Resultados
 
 Esta imagen representa la ejecucion de la prueba durante todo el tiempo
-![image](https://user-images.githubusercontent.com/2055110/236728971-b9444b9a-bfd2-4db8-9b66-4882e3ce1f50.png)
-
+![image](https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/68629507-f47f-4a3e-b252-662c3f9c22e0)
 esta imagen recopila la ejecucion de la prueba durante una ejecucion promedio de menos de 1500 ms, logrando 15 usuarios virtuales como tope antes de comenzar a degradar la aplicacion y el tiempo de respuesta.
 ![image](https://user-images.githubusercontent.com/2055110/236729091-51140144-06c4-499a-b88c-22c1b043d06c.png)
 
