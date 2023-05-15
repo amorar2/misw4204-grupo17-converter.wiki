@@ -1,0 +1,61 @@
+## Video Sustentacion:
+
+https://user-images.githubusercontent.com/2055110/236732306-937fd83e-a61b-4889-bee5-eb45459bb7d9.mp4
+
+# Diagrama de arquitectura
+![diagrama de arquitectura - entrega 3 - grupo 17](https://user-images.githubusercontent.com/111406550/236726074-874307a5-4b1c-4136-b3a9-6dc2cd8ebf70.png)
+
+## Escenario 1.
+Se deberá definir un escenario donde se pueda probar cuál es la máxima cantidad
+de peticiones HTTP por minuto que soporta el API con 30 archivos publicados. Para hacer
+pruebas de estrés se sugiere utilizar la herramienta Apache Bench (ab) o JMeter que debe
+instalarse en el ambiente de nube (para no sesgar los resultados de la prueba con la latencia
+que introduce la red, la máquina de pruebas debe ubicarse en el mismo segmento de red de la
+aplicación).
+El escenario y los resultados de las pruebas de estrés deberán ser documentados con gráficas
+que ilustran cómo se comporta el sistema a medida que el número de usuarios virtuales
+accediendo a la aplicación se incrementa hasta llegar al punto de degradar completamente el
+rendimiento del sistema.
+Restricciones del escenario. En las pruebas de stress el tiempo de respuesta promedio de la
+página debe ser de máximo 1.500 ms, si este tiempo no se cumple, se concluye que el sistema
+NO soporta la cantidad de peticiones de la prueba. En caso de que durante una prueba se
+generen más de un 1% de errores en las peticiones de la prueba, se concluye que el sistema NO
+soporta la cantidad de peticiones.
+
+## Analisis Resultados
+
+Esta imagen representa la ejecucion de la prueba durante todo el tiempo
+![image](https://user-images.githubusercontent.com/2055110/236728971-b9444b9a-bfd2-4db8-9b66-4882e3ce1f50.png)
+
+esta imagen recopila la ejecucion de la prueba durante una ejecucion promedio de menos de 1500 ms, logrando 15 usuarios virtuales como tope antes de comenzar a degradar la aplicacion y el tiempo de respuesta.
+![image](https://user-images.githubusercontent.com/2055110/236729091-51140144-06c4-499a-b88c-22c1b043d06c.png)
+
+
+## Escenario 2.
+Se deberá definir un escenario donde se pueda probar cuál es la máxima cantidad
+de archivos que pueden ser procesados por minuto en la aplicación. Para hacer pruebas de
+estrés se debe utilizar la herramienta Apache Bench (ab) o JMeter que debe instalarse en el
+ambiente de nube (para no sesgar los resultados de la prueba con la latencia que introduce la
+red, la máquina de pruebas debe ubicarse en el mismo segmento de red de la aplicación). Las
+pruebas de estrés deberán realizarse desde otros equipos diferentes a los utilizados para
+ejecutar el servidor web y el servidor de base de datos. El escenario y los resultados de las
+pruebas de estrés deberán ser documentados con gráficas que ilustran cómo se comporta el
+sistema a medida que el número de usuarios convirtiendo archivos se incrementa, hasta llegar
+al punto en que el tiempo para iniciar el procesamiento de un archivo enviado por un usuario
+supere los 10 minutos (600 segundos).
+
+## Analisis Resultados
+
+Despues de multiples ejecuciones se logra obtener una metrica de 30 peticiones por minuto para no superar el tiempo de espera de una tarea en 10 minutos.
+
+Se evidencia un numero lento de peticiones atendidas, se monitorea y cronometra el ejercicio varias veces hasta lograr procesar una tarea en menos de 10 minutos.
+![image](https://user-images.githubusercontent.com/2055110/236729473-afc4d1f0-2ec3-4faf-b49c-6c29ce542e29.png)
+
+Se evidencia un alto uso de CPU en el proceso de conversion de archivos durante todo el transcurso de la prueba
+![image](https://user-images.githubusercontent.com/2055110/236729917-87a76425-cf4e-4dad-8eeb-72d7472aebd3.png)
+
+Se concluye que la base de datos postgres muestra consumos muy bajos por debajo del 2-5% de cpu y memoria, el 
+![image](https://user-images.githubusercontent.com/2055110/236730251-b8573b62-3683-4674-9d9e-3affad092593.png)
+
+Se evidencia un incremento en el numero de conexiones que logra probar el funcionamiento del autoscaling en la plataforma.
+![image](https://user-images.githubusercontent.com/2055110/236730541-967f2260-743e-4cc4-9b1d-a9b9b3c0044b.png)
