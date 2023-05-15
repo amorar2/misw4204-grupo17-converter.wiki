@@ -1,6 +1,7 @@
 ## Video Sustentacion:
 
-https://user-images.githubusercontent.com/2055110/236732306-937fd83e-a61b-4889-bee5-eb45459bb7d9.mp4
+https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/2d7da377-61ae-4852-9847-8ee7ded3944e
+
 
 # Diagrama de arquitectura
 ![image](https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/4cac187e-5359-4cd3-ab10-5d776b6ee4a5)
