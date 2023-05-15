@@ -31,8 +31,7 @@ soporta la cantidad de peticiones.
 Esta imagen representa la ejecucion de la prueba durante todo el tiempo
 ![image](https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/68629507-f47f-4a3e-b252-662c3f9c22e0)
 esta imagen recopila la ejecucion de la prueba durante una ejecucion promedio de menos de 1500 ms, logrando 15 usuarios virtuales como tope antes de comenzar a degradar la aplicacion y el tiempo de respuesta.
-![image](https://user-images.githubusercontent.com/2055110/236729091-51140144-06c4-499a-b88c-22c1b043d06c.png)
-
+![image](https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/cecff8bc-9188-42bf-ac70-d06bc15852b0)
 
 ## Escenario 2.
 Se deberá definir un escenario donde se pueda probar cuál es la máxima cantidad
@@ -49,16 +48,13 @@ supere los 10 minutos (600 segundos).
 
 ## Analisis Resultados
 
-Despues de multiples ejecuciones se logra obtener una metrica de 30 peticiones por minuto para no superar el tiempo de espera de una tarea en 10 minutos.
-
-Se evidencia un numero lento de peticiones atendidas, se monitorea y cronometra el ejercicio varias veces hasta lograr procesar una tarea en menos de 10 minutos.
-![image](https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/ce8a626f-fc37-4de5-87b3-a42228fbdee9)
+Despues de multiples ejecuciones se logra obtener una metricaque sube de 30 peticiones por segundo  y luego de escalar a 3 pods logra subir alrededor de 5--60 conversiones por minuto para no superar el tiempo de espera de una tarea en 10 minutos.
 
 Se evidencia un alto uso de CPU en el proceso de conversion de archivos durante todo el transcurso de la prueba
 ![image](https://user-images.githubusercontent.com/2055110/236729917-87a76425-cf4e-4dad-8eeb-72d7472aebd3.png)
 
 Se concluye que la base de datos postgres muestra consumos muy bajos por debajo del 2-5% de cpu y memoria, el 
-![image](https://user-images.githubusercontent.com/2055110/236730251-b8573b62-3683-4674-9d9e-3affad092593.png)
+![image](https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/4e569545-2feb-44b0-ac03-d58ed3ca0441)
 
 Se evidencia un incremento en el numero de conexiones que logra probar el funcionamiento del autoscaling en la plataforma.
 ![image](https://user-images.githubusercontent.com/2055110/236730541-967f2260-743e-4cc4-9b1d-a9b9b3c0044b.png)
