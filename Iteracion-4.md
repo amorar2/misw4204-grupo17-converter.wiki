@@ -48,7 +48,7 @@ supere los 10 minutos (600 segundos).
 Despues de multiples ejecuciones se logra obtener una metrica de 30 peticiones por minuto para no superar el tiempo de espera de una tarea en 10 minutos.
 
 Se evidencia un numero lento de peticiones atendidas, se monitorea y cronometra el ejercicio varias veces hasta lograr procesar una tarea en menos de 10 minutos.
-![image](https://user-images.githubusercontent.com/2055110/236729473-afc4d1f0-2ec3-4faf-b49c-6c29ce542e29.png)
+![image](https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/ce8a626f-fc37-4de5-87b3-a42228fbdee9)
 
 Se evidencia un alto uso de CPU en el proceso de conversion de archivos durante todo el transcurso de la prueba
 ![image](https://user-images.githubusercontent.com/2055110/236729917-87a76425-cf4e-4dad-8eeb-72d7472aebd3.png)
