@@ -5,6 +5,9 @@ https://user-images.githubusercontent.com/2055110/236732306-937fd83e-a61b-4889-b
 # Diagrama de arquitectura
 ![image](https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/4cac187e-5359-4cd3-ab10-5d776b6ee4a5)
 
+como diferencias en el diagrama de arquitectura se remueve la dependencia de redis, se remueve celery y se agrega pub sub para comunicacion entre el servicio del api y el worker encargado de realizar la conversion de las imagenes.
+
+tambien se le agrega HPA y se le expone un puerto al worker porque se uso el mecanismo de pub sub de envio de mensajes en lugar del mecanismo de extraccion.
 
 ## Escenario 1.
 Se deberá definir un escenario donde se pueda probar cuál es la máxima cantidad
