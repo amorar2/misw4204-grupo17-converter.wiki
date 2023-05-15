@@ -59,3 +59,6 @@ Se concluye que la base de datos postgres muestra consumos muy bajos por debajo 
 
 Se evidencia un incremento en el numero de conexiones que logra probar el funcionamiento del autoscaling en la plataforma.
 ![image](https://user-images.githubusercontent.com/2055110/236730541-967f2260-743e-4cc4-9b1d-a9b9b3c0044b.png)
+
+![image](https://github.com/amorar2/misw4204-grupo17-converter/assets/2055110/33dda07f-63e2-4020-97a4-4b2ed53b0203)
+Metricas de uso de la base de datos durante la ejecucion de las pruebas de carga
